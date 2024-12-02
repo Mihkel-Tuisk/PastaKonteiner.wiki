@@ -1,6 +1,6 @@
 # PastaKonteiner
 
-**PastaKonteiner** on veebileht, mis aitab sul oma tekste lihtsalt ja kiirelt teistega jagada. Kui sul on mõni link või mõte, mida tahaksid jagada, siis loe ruum, saada kood ja kõik saavad selle koodiga sisu vaadata!
+**PastaKonteiner** on veebileht, mis aitab sul oma tekste lihtsalt ja kiirelt teistega jagada. Kui sul on mõni link või mõte, mida tahaksid jagada, siis loo ruum, saada kood ja kõik saavad selle koodiga sisu vaadata!
 
 ## Mis on PastaKonteiner?
 
