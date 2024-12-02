@@ -4,12 +4,12 @@
 
 ## Mis on PastaKonteiner?
 
-PastaKonteiner on loodud selleks, et tekstide jagamine oleks lihtne ja mugav. Kui sul on midagi, mida tahad teistega jagada, ei pea sa muretsema keeruliste seadistuste pärast. Lihtsalt loo ruum, saada sõbrale toakood ja kõik saavad sinna sisse minna, et seda teksti lugeda.
+PastaKonteiner on loodud selleks, et tekstide jagamine oleks lihtne ja mugav. Kui sul on midagi, mida tahad teistega jagada, ei pea sa muretsema keeruliste seadistuste pärast. Lihtsalt loo ruum, saada sõpradele toakood ja kõik saavad sinna sisse minna, et seda teksti lugeda.
 
 ## Kuidas see töötab?
 
 1. **Loo ruum**: Kirjuta oma tekst või mõtted, vajuta nuppu "Genereeri tuba" ja saad automaatselt 5-kohalise toakoodi.
-2. **Jaga koodi**: Saada oma sõbrale see toakood ja nad saavad sisu kergelt juurde pääseda.
+2. **Jaga koodi**: Saada oma sõbradele see toakood ja nad saavad sisule kergelt juurde pääseda.
 
 ## Piirangud
 
@@ -19,7 +19,7 @@ PastaKonteiner on loodud selleks, et tekstide jagamine oleks lihtne ja mugav. Ku
 
 ## Miks kasutada PastaKonteinerit?
 
-PastaKonteinerit on lihtne viis oma mõtete, ülesannete või linkide jagamiseks. Ükski keeruline registreerimine ega seaded pole vajalikud – lihtsalt sisesta tekst, loo kood ja jaga seda. Sa saad jagada kõike, mida tahad, ja teha seda kiiresti!
+PastaKonteinerit on lihtne viis oma mõtete, ülesannete või linkide jagamiseks. Mingisugune keeruline registreerimine ega seadistamine pole vajalik – lihtsalt sisesta tekst, loo kood ja jaga seda. Sa saad jagada kõike, mida tahad, ja teha seda kiiresti!
 
 Meie eesmärk on, et saaksid oma ülesanded ja ideed lihtsalt jagada ning tööde ja ülesannete jaotamine oleks kõigile võrdselt lihtne.
 
