@@ -23,7 +23,7 @@ PastaKonteinerit on lihtne viis oma mõtete, ülesannete või linkide jagamiseks
 
 Meie eesmärk on, et saaksid oma ülesanded ja ideed lihtsalt jagada ning tööde ja ülesannete jaotamine oleks kõigile võrdselt lihtne.
 
-## Arenduse käigus
+## Arenduse käigust
 
 PastaKonteineri arendamisel püüdsid **Mihkel** ja **Urmas** võrdselt tööülesandeid jagada, andes mõlemale sobivaid ülesandeid vastavalt nende oskustele. **Mihkel** keskendus rohkem **backendi** loomisele, kuna tal on tugevam kogemus serveripoolse arendusega. **Urmas** omakorda aitas rohkem **HTML-i** ja **CSS-i** arendusega, kuna ta tunneb end nendes valdkondades mugavamalt.
 
